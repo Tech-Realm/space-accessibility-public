@@ -9,12 +9,14 @@
 
 | Pack | Version | Summary | Keys (env names) | Checks |
 |---|---|---|---|---|
-| [alt-text-audit](alt-text-audit/) | 1.0.0 | Audit image alt text across a site or docs folder (HTML and Markdown) and list missing, filename, redundant and overlong alts | - | L2 test-verified · 1/1 via local-python · reliability 10/10 |
-| [color-contrast-check](color-contrast-check/) | 1.0.0 | Check text and UI colour pairs against WCAG contrast ratios (AA/AAA, normal and large text) | - | L2 test-verified · 1/1 via local-python · reliability 9/10 |
 | [html-a11y-check](html-a11y-check/) | 1.0.0 | Check HTML pages for common WCAG failures (missing lang/title/alt/labels, heading skips, empty links and buttons, duplicate ids) | - | L2 test-verified · 2/2 via local-python · reliability 9/9 |
 | [pdf-accessibility-check](pdf-accessibility-check/) | 1.0.0 | Check a PDF for the basics of an accessible document: tagged, language set, title shown, real text (not a scan) | - | L2 test-verified · 2/2 via local-python · reliability 9/9 |
-| [plain-language-check](plain-language-check/) | 1.0.0 | Score text for plain language (reading grade, long sentences, long words) so content is readable for more people | - | L2 test-verified · 2/2 via local-python · reliability 9/9 |
-| [subtitle-srt-check](subtitle-srt-check/) | 1.0.0 | Check an SRT subtitle file for overlaps, too-fast reading speed, long lines and too-short cues | - | L2 test-verified · 1/1 via local-python · reliability 9/9 |
+
+### documents-research
+
+| Pack | Version | Summary | Keys (env names) | Checks |
+|---|---|---|---|---|
+| [accessibility-toolkit](accessibility-toolkit/) | 1.0.0 | 4 small accessibility tools in one pack, each with its own spec, fixture and check: alt-text-audit, color-contrast-check, plain-language-check, subtitle-srt-check. | - | L1 executed · 5/5 via local · reliability 1/1 |
 
 Keys this space uses (names only; values stay in each user's vault): none
 

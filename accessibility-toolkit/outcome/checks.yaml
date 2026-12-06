@@ -1,0 +1,8 @@
+checks:
+  - {"name": "alt-text-audit.verdicts", "run": "cd tools/alt-text-audit && { python3 code/alt_audit.py outcome/fixtures/site ; }", "expect_regex": "a\\.jpg,Team at the 2026 launch event,duplicate for different images[\\s\\S]*b\\.jpg,,missing[\\s\\S]*c\\.png,DSC_0042,filename[\\s\\S]*Image of a red bicycle,redundant prefix[\\s\\S]*images=5 flagged=5"}
+  - {"name": "color-contrast-check.ratios", "run": "cd tools/color-contrast-check && { python3 code/contrast.py outcome/fixtures/pairs.txt ; }", "expect_regex": "#000000 on #ffffff ratio=21\\.00 AA-normal pass[\\s\\S]*#777777 on #ffffff ratio=4\\.48 AA-normal FAIL AA-large pass AAA-normal FAIL suggest #76767[56]"}
+  - {"name": "plain-language-check.simple-low-grade", "run": "cd tools/plain-language-check && { python3 code/readability.py outcome/fixtures/simple.md ; }", "expect_regex": "grade=[0-5]\\.\\d"}
+  - {"name": "plain-language-check.dense-high-grade", "run": "cd tools/plain-language-check && { python3 code/readability.py outcome/fixtures/dense.md ; }", "expect_regex": "grade=(1[4-9]|[2-9]\\d)\\.\\d[\\s\\S]*LONG \\(\\d\\d words\\)"}
+  - {"name": "subtitle-srt-check.problems", "run": "cd tools/subtitle-srt-check && { python3 code/srt_check.py outcome/fixtures/captions.srt ; }", "expect_regex": "cue 2: overlaps previous by 0\\.30s[\\s\\S]*cue 3: line 51 chars; reading speed 51\\.0 cps[\\s\\S]*cue 4: line 61 chars[\\s\\S]*cues=4 with_problems=3"}
+rubric:
+  - "Each tool's result is correct on a file of your own."

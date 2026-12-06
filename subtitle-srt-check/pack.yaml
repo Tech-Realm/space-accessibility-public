@@ -1,0 +1,31 @@
+name: subtitle-srt-check
+version: 1.0.0
+category: accessibility
+summary: "Check an SRT subtitle file for overlaps, too-fast reading speed, long lines and too-short cues"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public docs/standard practice; synthetic fixtures only"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: subtitle-quality-check
+outcome: "A per-cue list of subtitle problems (overlapping times, duration < 1 s or > 7 s, > 2 lines, line > 42 chars, reading speed > 17 chars/s) with a summary, so captions meet common accessibility guidelines."
+inputs: ".srt file"
+tools: [python3]
+compute: own
+domain_knowledge: "Common caption guidelines: max 2 lines, ~42 chars/line, 1-7 s per cue, reading speed <= 17 cps (adults); no overlaps."
+verification: L2
+evidence: "outcome/results.json (run r_20a03ee271, route local-python, 2026-12-04; 1 checks passed)"
+reliability: "2/2"
+cost: "measured: ~0.1s local compute per run, API $0 (free route local-python)"
+compatibility: "macOS 14+/Linux, Python 3.9+"
+routes:
+  - id: local-python
+    cost: free
+    run: "python3 code/srt_check.py captions.srt"
+    needs: {tools: [python3], env: []}
+    note: "stdlib Python, offline"
+paid_required: false
+own_route: local-python
+authored_by: agent:content

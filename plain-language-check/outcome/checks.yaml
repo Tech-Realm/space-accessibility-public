@@ -1,0 +1,9 @@
+checks:
+  - name: simple-low-grade
+    run: "python3 code/readability.py outcome/fixtures/simple.md"
+    expect_regex: "grade=[0-5]\\.\\d"
+  - name: dense-high-grade
+    run: "python3 code/readability.py outcome/fixtures/dense.md"
+    expect_regex: "grade=(1[4-9]|[2-9]\\d)\\.\\d[\\s\\S]*LONG \\(\\d\\d words\\)"
+rubric:
+  - "The output answers the goal for a real input, not just the fixture."

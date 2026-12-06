@@ -1,0 +1,6 @@
+checks:
+  - name: ratios
+    run: "python3 code/contrast.py outcome/fixtures/pairs.txt"
+    expect_regex: "#000000 on #ffffff ratio=21\\.00 AA-normal pass[\\s\\S]*#777777 on #ffffff ratio=4\\.48 AA-normal FAIL AA-large pass AAA-normal FAIL suggest #76767[56]"
+rubric:
+  - "The output answers the goal for a real input, not just the fixture."

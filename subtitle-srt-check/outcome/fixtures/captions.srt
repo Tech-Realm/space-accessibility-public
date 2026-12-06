@@ -1,0 +1,15 @@
+1
+00:00:01,000 --> 00:00:03,500
+Hello and welcome.
+
+2
+00:00:03,200 --> 00:00:05,000
+This cue starts before the last one ends.
+
+3
+00:00:05,500 --> 00:00:06,500
+This one has far too many words for a single second
+
+4
+00:00:07,000 --> 00:00:10,000
+This line is definitely much longer than forty-two characters

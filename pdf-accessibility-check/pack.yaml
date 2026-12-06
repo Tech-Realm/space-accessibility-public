@@ -1,0 +1,36 @@
+name: pdf-accessibility-check
+version: 1.0.0
+category: accessibility
+summary: "Check a PDF for the basics of an accessible document: tagged, language set, title shown, real text (not a scan)"
+needs: {env: [], tools: [python3, pdftotext]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public docs/standard practice; synthetic fixtures only"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: pdf-accessibility-check
+outcome: "A pass/fail list for a PDF: tagged (MarkInfo/StructTreeRoot), document language, title + DisplayDocTitle, tab order follows structure, extractable text (not image-only), from a stdlib scan plus pdftotext."
+inputs: ".pdf file"
+tools: [python3, pdftotext]
+compute: own
+domain_knowledge: "PDF/UA (ISO 14289) and WCAG PDF techniques: PDF1-PDF23; Matterhorn Protocol checkpoints for tags, language, title."
+verification: L2
+evidence: "outcome/results.json (run r_9bd6b934f8, route local-python, 2026-12-04; 2 checks passed)"
+reliability: "2/2"
+cost: "measured: ~0.18s local compute per run, API $0 (free route local-python)"
+compatibility: "macOS 14+/Linux, Python 3.9+"
+routes:
+  - id: local-python
+    cost: free
+    run: "python3 code/pdf_a11y.py doc.pdf"
+    needs: {tools: [python3, pdftotext], env: []}
+    note: "basic checks"
+  - id: verapdf
+    cost: free
+    run: "verapdf --flavour ua1 doc.pdf"
+    needs: {tools: [verapdf], env: []}
+    note: "full PDF/UA validation if installed"
+paid_required: false
+own_route: local-python
+authored_by: agent:content

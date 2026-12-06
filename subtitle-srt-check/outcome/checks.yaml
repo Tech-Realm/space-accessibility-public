@@ -1,0 +1,6 @@
+checks:
+  - name: problems
+    run: "python3 code/srt_check.py outcome/fixtures/captions.srt"
+    expect_regex: "cue 2: overlaps previous by 0\\.30s[\\s\\S]*cue 3: line 51 chars; reading speed 51\\.0 cps[\\s\\S]*cue 4: line 61 chars[\\s\\S]*cues=4 with_problems=3"
+rubric:
+  - "The output answers the goal for a real input, not just the fixture."

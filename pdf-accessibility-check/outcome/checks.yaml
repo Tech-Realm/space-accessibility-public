@@ -1,0 +1,9 @@
+checks:
+  - name: tagged-passes
+    run: "python3 code/pdf_a11y.py outcome/fixtures/tagged.pdf"
+    expect_regex: "has_text +pass[\\s\\S]*RESULT PASS"
+  - name: untagged-fails
+    run: "python3 code/pdf_a11y.py outcome/fixtures/untagged.pdf; test $? -eq 1"
+    expect_regex: "tagged +FAIL[\\s\\S]*has_text +pass[\\s\\S]*RESULT FAIL \\(4\\)"
+rubric:
+  - "The output answers the goal for a real input, not just the fixture."

@@ -1,0 +1,6 @@
+checks:
+  - name: verdicts
+    run: "python3 code/alt_audit.py outcome/fixtures/site"
+    expect_regex: "a\\.jpg,Team at the 2026 launch event,duplicate for different images[\\s\\S]*b\\.jpg,,missing[\\s\\S]*c\\.png,DSC_0042,filename[\\s\\S]*Image of a red bicycle,redundant prefix[\\s\\S]*images=5 flagged=5"
+rubric:
+  - "The output answers the goal for a real input, not just the fixture."

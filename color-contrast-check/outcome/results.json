@@ -1,0 +1,114 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.07
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:20:41",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "local-python",
+        "run": "r_94979546e9",
+        "secs": 0.04
+      },
+      {
+        "at": "2026-12-04T00:20:49",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_eba755480a",
+        "secs": 0.03
+      },
+      {
+        "at": "2026-12-04T00:21:03",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_7c239e3232",
+        "secs": 0.08
+      },
+      {
+        "at": "2026-12-04T10:10:33",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_69d6e0d408",
+        "secs": 0.08
+      },
+      {
+        "at": "2026-12-04T17:55:47",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_a6c8591e54",
+        "secs": 0.08
+      },
+      {
+        "at": "2026-12-04T17:55:47",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_8c239a9cb1",
+        "secs": 0.09
+      },
+      {
+        "at": "2026-12-04T17:55:48",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_9a9328db82",
+        "secs": 0.1
+      },
+      {
+        "at": "2026-12-04T18:07:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_f8f3ca75b5",
+        "secs": 0.06
+      },
+      {
+        "at": "2026-12-04T18:07:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_add0cb7151",
+        "secs": 0.06
+      },
+      {
+        "at": "2026-12-04T18:07:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-python",
+        "run": "r_09cc6393db",
+        "secs": 0.05
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 10
+    },
+    "route": "local-python",
+    "run": "r_09cc6393db",
+    "secs": 0.05,
+    "total": 1
+  }
+}

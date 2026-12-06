@@ -1,0 +1,9 @@
+checks:
+  - name: bad-flagged
+    run: "python3 code/a11y.py outcome/fixtures/bad.html; test $? -eq 1"
+    expect_regex: "3\\.1\\.1 <html> has no lang[\\s\\S]*2\\.4\\.2[\\s\\S]*h1 -> h3[\\s\\S]*without alt: IMG_2041[\\s\\S]*filename: logo\\.png[\\s\\S]*empty link: /cart[\\s\\S]*failures=9 files=1"
+  - name: good-clean
+    run: "python3 code/a11y.py outcome/fixtures/good.html"
+    expect_stdout: "failures=0 files=1"
+rubric:
+  - "The output answers the goal for a real input, not just the fixture."
